@@ -1,0 +1,137 @@
+[
+  {
+    "externalId": "nw-4821",
+    "url": "https://jobs.example.com/northwind-labs-senior-full-stack-engineer",
+    "title": "Senior Full-Stack Engineer",
+    "company": "Northwind Labs",
+    "location": "Remote (US)",
+    "remote": true,
+    "salary": "$165,000 – $195,000",
+    "postedAt": "2026-07-08",
+    "deadline": "2026-07-16",
+    "description": "Northwind Labs builds workflow tools that help operations teams retire spreadsheets for good. We're hiring a Senior Full-Stack Engineer to own features end to end, from database schema to polished UI. You'll work in a TypeScript monorepo with React on the front end and Node.js services on the back end, backed by PostgreSQL. Day to day you'll design APIs, build accessible React components, write tests, and review pull requests. We care about product quality and shipping in small, safe increments. You'll partner directly with product and design in a small, senior team where your decisions carry weight. What we're looking for: 5+ years building web applications, deep fluency in TypeScript, React, and Node.js, comfort designing relational schemas and REST or GraphQL APIs, and a track record of owning features rather than tickets. Nice to have: experience with GraphQL federation, AWS, and CI/CD pipelines. We're fully remote across US time zones with quarterly onsite gatherings. Benefits include equity, full health coverage, and a generous learning budget."
+  },
+  {
+    "externalId": "bw-2207",
+    "url": "https://jobs.example.com/brightwave-senior-frontend-engineer",
+    "title": "Senior Frontend Engineer",
+    "company": "Brightwave",
+    "location": "Austin, TX (Hybrid)",
+    "remote": false,
+    "salary": "$150,000 – $180,000",
+    "postedAt": "2026-07-05",
+    "description": "Brightwave is a climate-analytics startup in downtown Austin. We're looking for a Senior Frontend Engineer to lead the build-out of our customer dashboard and shared component library. You'll write modern React and TypeScript, obsess over performance and accessibility, and help define the patterns the rest of the team builds on. This is a frontend-focused role: you'll collaborate closely with designers, turn Figma into pixel-accurate, responsive interfaces, and mentor two mid-level engineers. We work hybrid, three days a week in our East Austin office. What we're looking for: 5+ years of frontend engineering, expert-level React and TypeScript, a strong eye for UI craft and design systems, and experience with data visualization (D3, Recharts, or similar). Nice to have: Storybook, testing with Playwright, and experience shipping a design system from scratch. You should be comfortable owning the frontend architecture and advocating for the user. We offer competitive salary, equity, and a calm, focused engineering culture that values deep work over meetings."
+  },
+  {
+    "externalId": "ks-1130",
+    "url": "https://jobs.example.com/kestrel-systems-full-stack-engineer",
+    "title": "Full-Stack Engineer",
+    "company": "Kestrel Systems",
+    "location": "Remote (US)",
+    "remote": true,
+    "salary": "$140,000 – $170,000",
+    "postedAt": "2026-07-02",
+    "description": "Kestrel Systems helps logistics companies track shipments in real time. We're a remote-first team of twelve and we're adding a Full-Stack Engineer who's happy moving across the stack. Our product runs on a Node.js and TypeScript backend with a React front end, PostgreSQL for storage, and Redis for real-time updates. You'll build customer-facing features, harden our APIs, and improve the reliability of our event pipeline. We value engineers who can reason about tradeoffs, write clear code, and communicate well in writing since we're distributed across five time zones. What we're looking for: 4+ years of professional web development, solid TypeScript and React skills, comfort writing Node.js services and SQL, and an appetite for ownership. Nice to have: experience with WebSockets, message queues, and observability tooling. We won't ask you to be on call more than one week a quarter. Compensation includes equity, home-office stipend, and four weeks of paid time off. If you like small teams, real ownership, and shipping software people depend on every day, we'd love to talk."
+  },
+  {
+    "externalId": "ac-3390",
+    "url": "https://jobs.example.com/aurora-commerce-senior-software-engineer",
+    "title": "Senior Software Engineer, Full-Stack",
+    "company": "Aurora Commerce",
+    "location": "Remote (US)",
+    "remote": true,
+    "salary": "$160,000 – $190,000",
+    "postedAt": "2026-06-28",
+    "deadline": "2026-07-25",
+    "description": "Aurora Commerce powers checkout for thousands of independent online stores. We're hiring a Senior Software Engineer to join our payments experience team. You'll build and maintain the TypeScript services and React interfaces that merchants use to configure their storefronts, and you'll help us scale a system that processes millions of transactions a month. Reliability matters here: we practice thorough code review, write meaningful tests, and roll out changes behind feature flags. You'll collaborate with product managers and other senior engineers to break down ambiguous problems into shippable increments. What we're looking for: 5+ years of full-stack experience, strong command of TypeScript, React, and Node.js, experience with PostgreSQL and RESTful API design, and a pragmatic, quality-first mindset. Nice to have: familiarity with payments, event-driven architectures, and performance profiling. We're fully remote within the US, with an annual company offsite. Benefits include equity, comprehensive health insurance, 401(k) match, and a meaningful professional-development budget. Join a team that treats engineering as a craft and gives you the autonomy to do your best work."
+  },
+  {
+    "externalId": "mc-7712",
+    "url": "https://jobs.example.com/meridian-cloud-platform-engineer",
+    "title": "Platform Engineer",
+    "company": "Meridian Cloud",
+    "location": "Remote (US)",
+    "remote": true,
+    "salary": "$155,000 – $185,000",
+    "postedAt": "2026-07-09",
+    "description": "Meridian Cloud runs the internal developer platform that hundreds of engineers build on every day. We're hiring a Platform Engineer to expand our self-service tooling and keep our infrastructure fast and reliable. You'll write TypeScript and Go tooling, manage Kubernetes clusters, build CI/CD pipelines, and codify infrastructure with Terraform. The goal is to make the right thing the easy thing for product teams: golden paths, sensible defaults, and guardrails instead of gates. What we're looking for: 4+ years in platform, infrastructure, or backend engineering, strong scripting or programming skills (TypeScript, Go, or Python), hands-on Kubernetes experience, and comfort with cloud infrastructure on AWS or GCP. Nice to have: Terraform, observability stacks (Prometheus, Grafana), and experience building internal developer tools. This role leans heavily toward infrastructure and reliability rather than product UI work, so you should enjoy systems problems and operational excellence. We're remote-first across US time zones. Benefits include equity, on-call compensation, health coverage, and a hardware budget. If you like making other engineers dramatically more productive, this is the role for you."
+  },
+  {
+    "externalId": "ra-5561",
+    "url": "https://jobs.example.com/ridgeline-analytics-backend-engineer",
+    "title": "Backend Engineer",
+    "company": "Ridgeline Analytics",
+    "location": "Remote (US)",
+    "remote": true,
+    "salary": "$145,000 – $175,000",
+    "postedAt": "2026-06-30",
+    "description": "Ridgeline Analytics turns messy operational data into clear decisions for mid-market manufacturers. We're hiring a Backend Engineer to design and build the services that ingest, transform, and serve that data. Our stack is Python and Django with PostgreSQL, plus a growing set of data-pipeline jobs. You'll model schemas, build well-tested REST APIs, optimize slow queries, and help evolve our ingestion pipeline as we onboard larger customers. This is a backend-focused role; you'll occasionally touch a React admin panel, but the heart of the work is server-side. What we're looking for: 4+ years of backend engineering, strong Python skills, experience designing REST APIs and relational schemas, and solid SQL. Nice to have: Django, data-pipeline or ETL experience, and familiarity with Celery or Airflow. You should care about correctness, write clear tests, and enjoy taming data. We're a remote team with a strong writing culture and light meeting load. Benefits include equity, health insurance, a home-office stipend, and dedicated focus time. Come help us build the data backbone that our customers run their operations on."
+  },
+  {
+    "externalId": "vg-9004",
+    "url": "https://jobs.example.com/vantage-staff-software-engineer",
+    "title": "Staff Software Engineer",
+    "company": "Vantage",
+    "location": "Austin, TX (Hybrid)",
+    "remote": false,
+    "salary": "$210,000 – $250,000",
+    "postedAt": "2026-07-01",
+    "deadline": "2026-07-14",
+    "description": "Vantage is a Series C fintech based in Austin building the accounting platform for modern businesses. We're looking for a Staff Software Engineer to set technical direction across multiple teams. This is a high-leverage role: you'll lead the design of systems that span our TypeScript and React web app and our Node.js and Java services, mentor senior engineers, and drive our most ambiguous, cross-cutting initiatives. You won't be a manager, but you will be a force multiplier — writing design docs, unblocking teams, and raising the engineering bar through review and example. What we're looking for: 8+ years of software engineering with significant time at senior-plus levels, a track record of leading large technical projects to completion, deep expertise in at least one part of our stack, and excellent written and verbal communication. Nice to have: fintech or payments background, experience scaling teams, and distributed-systems chops. We work hybrid from our downtown Austin office three days a week. Compensation is top of market and includes significant equity. If you're ready to operate at staff scope and shape how a fast-growing company builds, let's talk."
+  },
+  {
+    "externalId": "cl-6642",
+    "url": "https://jobs.example.com/copperline-growth-engineer",
+    "title": "Growth Engineer",
+    "company": "Copperline",
+    "location": "Remote (US)",
+    "remote": true,
+    "salary": "$135,000 – $165,000",
+    "postedAt": "2026-06-25",
+    "description": "Copperline is a consumer subscription app on a mission to make personal finance feel effortless. We're hiring a Growth Engineer to sit at the intersection of engineering, marketing, and data. You'll build and run experiments across our signup funnel, landing pages, and onboarding flows, then measure what actually moves the needle. Our stack is TypeScript and React on the front end with Node.js services behind it, plus an analytics and experimentation layer you'll help extend. Half the job is shipping clean full-stack code; the other half is forming hypotheses, instrumenting events, and reading the results honestly. What we're looking for: 3+ years of full-stack web development, strong TypeScript and React skills, comfort with SQL and analytics tooling, and genuine curiosity about user behavior. Nice to have: experience with A/B testing frameworks, marketing tech, and conversion optimization. You should be comfortable with ambiguity and motivated by measurable impact rather than tickets closed. We're remote-first with a bias toward async work. Benefits include equity, health coverage, and a wellness stipend. If you like the idea of engineering that's directly tied to business outcomes, come build with us."
+  },
+  {
+    "externalId": "tp-8815",
+    "url": "https://jobs.example.com/tidepool-mobile-senior-ios-engineer",
+    "title": "Senior iOS Engineer",
+    "company": "Tidepool Mobile",
+    "location": "San Francisco, CA (On-site)",
+    "remote": false,
+    "salary": "$170,000 – $200,000",
+    "postedAt": "2026-07-07",
+    "description": "Tidepool Mobile builds beautiful, high-performance consumer apps used by millions of people. We're hiring a Senior iOS Engineer to own major features in our flagship app. You'll write idiomatic Swift, build fluid interfaces with SwiftUI and UIKit, and squeeze every millisecond out of the main thread. This is a deeply native role: you'll work with Core Data, push notifications, background tasks, and the latest iOS frameworks, and you'll partner with designers to ship interactions that feel magical. What we're looking for: 5+ years of native iOS development, expert Swift skills, deep familiarity with SwiftUI, UIKit, and the Apple ecosystem, and a portfolio of shipped apps in the App Store. Nice to have: experience with Combine, Core Animation, and mentoring other mobile engineers. This role is fully on-site at our San Francisco headquarters five days a week — we believe our best mobile work happens in the same room. Compensation includes equity, health benefits, and a commuter stipend. If you live and breathe iOS and want to craft experiences that delight millions, we'd love to see your work."
+  },
+  {
+    "externalId": "hr-2288",
+    "url": "https://jobs.example.com/helios-robotics-embedded-software-engineer",
+    "title": "Embedded Software Engineer",
+    "company": "Helios Robotics",
+    "location": "Boston, MA (On-site)",
+    "remote": false,
+    "salary": "$140,000 – $175,000",
+    "postedAt": "2026-06-22",
+    "description": "Helios Robotics designs autonomous mobile robots for warehouse automation. We're hiring an Embedded Software Engineer to write the firmware that makes our machines move safely and precisely. You'll program in C and C++ on real-time operating systems, write device drivers, integrate sensors and motor controllers, and debug on real hardware with oscilloscopes and logic analyzers. This is low-level, safety-critical work where a missed deadline can mean a missed control loop. You'll collaborate with mechanical and electrical engineers to bring new hardware to life. What we're looking for: 4+ years of embedded software development, strong C and C++ skills, experience with RTOS, microcontrollers, and hardware bring-up, and a solid grasp of real-time constraints and low-level debugging. Nice to have: experience with ROS, CAN bus, motor control, and functional-safety standards. This role is fully on-site at our Boston lab because the work requires hands-on access to hardware. Compensation includes equity, full benefits, and the chance to see your code drive real robots on a factory floor. If you love making atoms move with code, come build the future of automation with us."
+  },
+  {
+    "externalId": "qy-4407",
+    "url": "https://jobs.example.com/quantly-data-scientist",
+    "title": "Data Scientist",
+    "company": "Quantly",
+    "location": "Remote (US)",
+    "remote": true,
+    "salary": "$150,000 – $185,000",
+    "postedAt": "2026-07-03",
+    "description": "Quantly helps insurers price risk more accurately using machine learning. We're hiring a Data Scientist to build and ship predictive models that go straight into production decisions. You'll explore large datasets, engineer features, train and validate models, and partner with engineers to deploy them. Our toolkit is Python — pandas, scikit-learn, and PyTorch — with SQL for data access and notebooks for exploration. The role blends rigorous statistics with practical model-building: you'll need to know when a simple regression beats a deep net, and how to explain your results to non-technical stakeholders. What we're looking for: 3+ years in data science or applied machine learning, strong Python and statistics fundamentals, hands-on experience with the scientific Python stack, and the ability to translate a business question into a modeling problem. Nice to have: experience with time-series forecasting, MLOps tooling, and the insurance or fintech domain. A graduate degree in a quantitative field is a plus but not required. We're fully remote across the US. Benefits include equity, health coverage, conference budget, and dedicated research time. Come turn data into decisions that matter."
+  },
+  {
+    "externalId": "bh-1954",
+    "url": "https://jobs.example.com/banyan-health-frontend-engineer",
+    "title": "Frontend Engineer",
+    "company": "Banyan Health",
+    "location": "New York, NY (On-site)",
+    "remote": false,
+    "salary": "$130,000 – $160,000",
+    "postedAt": "2026-06-20",
+    "description": "Banyan Health builds software that helps hospitals coordinate patient care. We're hiring a Frontend Engineer to work on our clinician-facing web application. Our front end is built with Angular and TypeScript, and you'll develop new features, maintain existing screens, and ensure the interface meets healthcare accessibility and compliance requirements. You'll work closely with clinical subject-matter experts to make sure the software fits real hospital workflows. This is a detail-oriented role in a regulated environment where correctness and reliability come first. What we're looking for: 3+ years of frontend engineering, strong TypeScript skills, professional experience with Angular, and familiarity with building complex forms and data tables. Nice to have: experience with RxJS, healthcare or other regulated industries, and accessibility standards like WCAG. This position is fully on-site at our Manhattan office five days a week to support close collaboration with our clinical teams. Compensation includes health benefits, a pension plan, and the meaning that comes from building software that improves patient care. If you want your engineering work to have a direct human impact, we'd love to hear from you."
+  }
+]

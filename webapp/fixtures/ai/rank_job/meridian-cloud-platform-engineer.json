@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "technical": 66,
+    "experience": 58,
+    "logistics": 95,
+    "career": 60
+  },
+  "overall": 63,
+  "verdict": "moderate",
+  "strengths": [
+    "Your TypeScript skills transfer directly — the platform tooling here is written in TypeScript and Go, and you'd be productive on the tooling side quickly.",
+    "The role is fully remote across US time zones, which fits how you want to work.",
+    "If you've set up CI/CD or deployment pipelines in past roles, that experience maps onto part of this job."
+  ],
+  "gaps": [
+    "This role leans heavily on infrastructure: hands-on Kubernetes, Terraform, and cloud operations are central, and those aren't the core of a product-focused full-stack background.",
+    "There's little product UI work here — the day-to-day is systems, reliability, and internal tooling, which is a meaningful shift from building user-facing features.",
+    "Go is used alongside TypeScript; you can learn it, but expect a ramp if you haven't written it in production."
+  ],
+  "summary": "Worth a look — your TypeScript carries over, but this is an infrastructure-heavy role that's a step away from product full-stack work."
+}

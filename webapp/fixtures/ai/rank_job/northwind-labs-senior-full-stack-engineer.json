@@ -1,0 +1,20 @@
+{
+  "scores": {
+    "technical": 93,
+    "experience": 88,
+    "logistics": 96,
+    "career": 86
+  },
+  "overall": 91,
+  "verdict": "strong",
+  "strengths": [
+    "This is a near-perfect stack match: the role is built on TypeScript, React, and Node.js with PostgreSQL, which is exactly your core toolkit.",
+    "They want an engineer who owns features end to end and works directly with product and design — that mirrors how you've operated as a senior full-stack engineer.",
+    "Fully remote across US time zones fits your working preferences with no relocation or commute tradeoffs."
+  ],
+  "gaps": [
+    "The posting lists GraphQL federation as a nice-to-have; if your API work has been mostly REST, it's worth a quick brush-up before an interview.",
+    "AWS and CI/CD are mentioned as pluses — highlight any deployment and pipeline experience you have, even if it isn't your primary focus."
+  ],
+  "summary": "Great fit — your TypeScript, React, and Node.js background lines up almost exactly with what this senior full-stack role needs."
+}

@@ -1,0 +1,20 @@
+{
+  "scores": {
+    "technical": 37,
+    "experience": 42,
+    "logistics": 88,
+    "career": 41
+  },
+  "overall": 41,
+  "verdict": "weak",
+  "strengths": [
+    "Your strong programming foundation means you could pick up the tooling, and engineers who write clean, production-minded code are valued on any data team.",
+    "The role is fully remote, which removes any location friction."
+  ],
+  "gaps": [
+    "This is a data-science role built on Python, pandas, scikit-learn, and PyTorch with a heavy statistics and machine-learning core — that modeling background isn't part of your profile.",
+    "The job is about training and validating predictive models, not building web applications, so it's a career pivot rather than a lateral move.",
+    "They look for applied ML or statistics experience (and often a quantitative graduate degree), which would be a significant gap to close before you'd be competitive."
+  ],
+  "summary": "Not a fit — a machine-learning and statistics role that would be a career change from full-stack engineering, despite the remote flexibility."
+}
