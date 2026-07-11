@@ -1,0 +1,41 @@
+{
+  "name": "jobpilot-webapp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev --port 3000",
+    "build": "vite build",
+    "start": "node .output/server/index.mjs",
+    "typecheck": "tsc --noEmit",
+    "seed": "tsx scripts/seed.ts",
+    "screenshot": "tsx scripts/screenshot.ts",
+    "db:push": "drizzle-kit push"
+  },
+  "//": "Versions are pinned exactly: this repo ignores bun.lock, so exact pins are the reproducibility guarantee for Phase 2 worktrees. Do not edit in Phase 2.",
+  "dependencies": {
+    "@tanstack/react-router": "1.170.17",
+    "@tanstack/react-start": "1.168.27",
+    "better-sqlite3": "11.10.0",
+    "drizzle-orm": "0.38.4",
+    "lucide-react": "0.469.0",
+    "node-cron": "3.0.3",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.2",
+    "@types/better-sqlite3": "7.6.13",
+    "@types/node": "22.20.1",
+    "@types/node-cron": "3.0.11",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "4.7.0",
+    "drizzle-kit": "0.30.6",
+    "playwright": "1.61.1",
+    "tailwindcss": "4.3.2",
+    "tsx": "4.23.0",
+    "typescript": "5.9.3",
+    "vite": "6.4.3"
+  }
+}
