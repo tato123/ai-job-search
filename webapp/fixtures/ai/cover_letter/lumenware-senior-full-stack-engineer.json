@@ -1,0 +1,11 @@
+{
+  "greeting": "Dear Lumenware Hiring Team,",
+  "paragraphs": [
+    "I'm applying for the Senior Full-Stack Engineer role at Lumenware. For the last eight years I've built payments and billing software end to end — PostgreSQL data models, Node.js and GraphQL services, and the React and TypeScript interfaces on top — and a role that spans the whole stack is exactly where I want to be.",
+    "At Brightwave I own our payments platform from the database up. I led the React and TypeScript rebuild of the customer dashboard, cutting page load time by 45%, and I designed the Node.js and GraphQL services and PostgreSQL schema behind it, holding 99.95% uptime for more than a million monthly active users. When hot billing paths got slow, I added Redis caching and instrumented the queries rather than papering over it.",
+    "Before that, at Nimbus Analytics, I built GraphQL and REST APIs in Node.js and the React and D3 dashboards they powered for 300+ enterprise customers, shipping in a fully remote team with Docker and CI/CD on AWS. I like owning a feature all the way through, and I care about the reliability details that matter most in financial software.",
+    "I'd love to talk about how I can help Lumenware build and scale its platform. Thank you for your consideration."
+  ],
+  "closing": "Sincerely,",
+  "signature": "Alex Morgan"
+}
