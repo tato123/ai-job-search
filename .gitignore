@@ -72,3 +72,5 @@ upskill/*.md
 .agents/**/node_modules/
 .agents/**/*.log
 .agents/usage/
+webapp/data/
+webapp/node_modules/
