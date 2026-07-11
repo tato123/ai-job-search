@@ -1,0 +1,120 @@
+{
+  "fullName": "Alex Morgan",
+  "email": "alex.morgan@example.com",
+  "phone": "+1 555 014 2288",
+  "location": "Austin, TX",
+  "headline": "Senior Full-Stack Engineer — TypeScript, React & Node.js",
+  "summary": "Senior full-stack engineer with 9 years building and scaling web products end to end. I specialize in TypeScript across the stack — React on the front end, Node.js services and PostgreSQL behind them — and enjoy turning ambiguous product goals into reliable, well-tested software. I have led small teams, owned services in production on AWS, and care deeply about developer experience and clean, maintainable code.",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/alexmorgan-dev" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/alex-morgan-eng" },
+    { "label": "Portfolio", "url": "https://alexmorgan.dev" }
+  ],
+  "constraints": {
+    "locations": ["Austin, TX", "Remote (US)"],
+    "dealBreakers": [
+      "No relocation outside Austin",
+      "No fully on-site roles outside Austin",
+      "No unpaid take-home projects longer than 4 hours"
+    ],
+    "targets": [
+      "Senior or Staff Full-Stack Engineer",
+      "Product-focused engineering teams",
+      "Developer tools",
+      "Fintech",
+      "Climate tech"
+    ]
+  },
+  "experiences": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Meridian Software",
+      "location": "Austin, TX",
+      "startDate": "Mar 2021",
+      "endDate": "Present",
+      "current": true,
+      "bullets": [
+        "Lead engineer on the customer-facing analytics dashboard, a React and TypeScript app used by 40,000+ monthly active users.",
+        "Designed and built a Node.js and PostgreSQL reporting service that cut p95 query latency from 4.2s to under 600ms by introducing incremental materialized views.",
+        "Introduced a typed API layer with tRPC and Zod, eliminating a class of client/server contract bugs and speeding up feature delivery.",
+        "Mentored four engineers, ran the team's code-review practice, and drove adoption of trunk-based development with feature flags.",
+        "Migrated the deployment pipeline to AWS ECS with infrastructure-as-code (Terraform), reducing release time from 45 minutes to 8."
+      ]
+    },
+    {
+      "title": "Full-Stack Engineer",
+      "company": "Loop & Ladder",
+      "location": "Remote",
+      "startDate": "Jun 2018",
+      "endDate": "Feb 2021",
+      "current": false,
+      "bullets": [
+        "Second engineering hire at an early-stage SaaS startup; helped grow the product from prototype to 3,000 paying teams.",
+        "Built core scheduling and billing features across a React front end and a Node.js/Express + PostgreSQL back end.",
+        "Implemented Stripe billing, usage metering, and a self-serve onboarding flow that lifted trial-to-paid conversion by 18%.",
+        "Set up the company's first CI/CD pipeline and automated test suite (Jest, Playwright), taking releases from weekly to daily.",
+        "Owned on-call for the platform and reduced error rates by instrumenting the stack with structured logging and Sentry."
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "company": "Brightwork Digital Agency",
+      "location": "Austin, TX",
+      "startDate": "Aug 2015",
+      "endDate": "May 2018",
+      "current": false,
+      "bullets": [
+        "Delivered 20+ client websites and web apps using React, Node.js, and PostgreSQL, from e-commerce storefronts to booking systems.",
+        "Built reusable component libraries and project scaffolding that cut new-project setup from days to hours.",
+        "Worked directly with clients to scope features, translate requirements into estimates, and ship on tight agency timelines.",
+        "Introduced automated accessibility and performance checks into the agency's build process."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS",
+      "field": "Computer Science",
+      "institution": "The University of Texas at Austin",
+      "startYear": "2011",
+      "endYear": "2015",
+      "details": "Graduated with honors. Coursework in distributed systems, databases, and human-computer interaction."
+    }
+  ],
+  "skills": {
+    "primary": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "AWS",
+      "REST APIs",
+      "GraphQL",
+      "Docker",
+      "CI/CD"
+    ],
+    "secondary": [
+      "Next.js",
+      "tRPC",
+      "Redis",
+      "Terraform",
+      "Jest",
+      "Playwright",
+      "Tailwind CSS",
+      "Python",
+      "Kafka",
+      "System design"
+    ]
+  },
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "completed": "2022"
+    },
+    {
+      "name": "MongoDB Certified Developer Associate",
+      "completed": "2020"
+    }
+  ]
+}
