@@ -12,7 +12,6 @@ import {
   type MatchStatus,
   type MatchVerdict,
 } from '~/server/db/schema'
-import { startCron } from './cron'
 
 /*
  * Read + mutation server functions for the Job Feed (SPEC §4.1).
@@ -73,7 +72,8 @@ const CLOSED_APP_STATUSES = ['rejected', 'no_response']
 export const getFeedData = createServerFn({ method: 'GET' }).handler(
   async (): Promise<FeedData> => {
     // Keep the scheduler in sync on first server touch. Idempotent + lazy.
-    startCron()
+    // Dynamic import so node-cron / the DB never enter the client bundle.
+    await import('./cron').then((m) => m.startCron())
 
     const db = getDb()
 

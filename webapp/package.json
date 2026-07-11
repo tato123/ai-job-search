@@ -8,6 +8,7 @@
     "start": "node .output/server/index.mjs",
     "typecheck": "tsc --noEmit",
     "seed": "tsx scripts/seed.ts",
+    "build:sample-resume": "tsx scripts/build-sample-resume.ts",
     "screenshot": "tsx scripts/screenshot.ts",
     "db:push": "drizzle-kit push"
   },

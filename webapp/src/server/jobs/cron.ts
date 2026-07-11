@@ -2,7 +2,7 @@ import cron, { type ScheduledTask } from 'node-cron'
 import { getDb } from '~/server/db/db'
 import { settings } from '~/server/db/schema'
 import { eq } from 'drizzle-orm'
-import { runScan } from './scan'
+import { runScan } from './scan-core'
 
 /*
  * In-process scheduler (SPEC §1, §4.6). A single node-cron task runs `runScan`

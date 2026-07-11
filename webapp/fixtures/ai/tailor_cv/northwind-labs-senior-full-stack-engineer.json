@@ -1,0 +1,83 @@
+{
+  "summary": "Senior full-stack engineer with nine years shipping web products end to end in TypeScript — React on the front end, Node.js services and PostgreSQL behind them. I own features from schema design through API to a polished, accessible UI, partner closely with product and design, and ship in small, safe increments. That end-to-end ownership is exactly what Northwind Labs' Senior Full-Stack Engineer role calls for.",
+  "headline": "Senior Full-Stack Engineer — TypeScript · React · Node.js · PostgreSQL",
+  "experiences": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Meridian Software",
+      "location": "Austin, TX",
+      "startDate": "Mar 2021",
+      "endDate": "Present",
+      "current": true,
+      "bullets": [
+        "Own the customer-facing analytics product end to end — a React and TypeScript front end backed by Node.js services and PostgreSQL, used by 40,000+ monthly active users.",
+        "Designed the relational schema and reporting service that cut p95 query latency from 4.2s to under 600ms by introducing incremental materialized views.",
+        "Introduced a typed API layer with tRPC and Zod, eliminating a class of client/server contract bugs and speeding up feature delivery.",
+        "Run the team's code-review practice and mentor four engineers, driving trunk-based development with feature flags.",
+        "Migrated deployment to AWS ECS with Terraform infrastructure-as-code, cutting release time from 45 minutes to 8."
+      ]
+    },
+    {
+      "title": "Full-Stack Engineer",
+      "company": "Loop & Ladder",
+      "location": "Remote",
+      "startDate": "Jun 2018",
+      "endDate": "Feb 2021",
+      "current": false,
+      "bullets": [
+        "Second engineering hire; built core scheduling and billing features across a React front end and a Node.js/Express + PostgreSQL back end, growing the product from prototype to 3,000 paying teams.",
+        "Implemented Stripe billing, usage metering, and a self-serve onboarding flow that lifted trial-to-paid conversion by 18%.",
+        "Set up the company's first CI/CD pipeline and automated test suite (Jest, Playwright), taking releases from weekly to daily.",
+        "Owned on-call and reduced error rates by instrumenting the stack with structured logging and Sentry."
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "company": "Brightwork Digital Agency",
+      "location": "Austin, TX",
+      "startDate": "Aug 2015",
+      "endDate": "May 2018",
+      "current": false,
+      "bullets": [
+        "Delivered 20+ client web applications with React, Node.js, and PostgreSQL, owning features from scoping through delivery.",
+        "Built reusable component libraries and project scaffolding that cut new-project setup from days to hours."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS",
+      "field": "Computer Science",
+      "institution": "The University of Texas at Austin",
+      "startYear": "2011",
+      "endYear": "2015",
+      "details": "Graduated with honors. Coursework in distributed systems, databases, and human-computer interaction."
+    }
+  ],
+  "orderedSkills": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "REST APIs",
+    "GraphQL",
+    "AWS",
+    "CI/CD",
+    "Docker",
+    "JavaScript",
+    "tRPC",
+    "Jest",
+    "Playwright",
+    "System design"
+  ],
+  "certifications": [
+    { "name": "AWS Certified Solutions Architect – Associate", "completed": "2022" },
+    { "name": "MongoDB Certified Developer Associate", "completed": "2020" }
+  ],
+  "tailoringNotes": [
+    "Led with the Meridian Software work because Northwind's role centers on end-to-end ownership across TypeScript, React, Node.js, and PostgreSQL — the exact stack in the posting.",
+    "Foregrounded schema design and the tRPC/Zod API layer, since the role explicitly asks for engineers who design relational schemas and REST or GraphQL APIs.",
+    "Pulled AWS and the CI/CD pipeline work forward because the posting lists them as pluses.",
+    "Kept the agency role to two lines so the emphasis stays on senior, full-stack ownership. GraphQL is present, though the posting's GraphQL-federation nice-to-have is a lighter area worth noting in an interview."
+  ]
+}

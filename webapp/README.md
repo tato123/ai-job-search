@@ -5,8 +5,9 @@ workflow into a UI: upload a resume, review matched jobs, generate a tailored CV
 cover letter per job, run a local ATS check on the PDFs, download them, and track
 outcomes.
 
-See [`SPEC.md`](./SPEC.md) for the full implementation spec. This README covers how
-to run what exists today (Phase 1: app shell, routing, DB, AI task contracts).
+See [`SPEC.md`](./SPEC.md) for the full implementation spec. The full journey works
+end to end in fixture mode: upload the sample resume → scan the fixture job portal →
+generate a tailored CV + cover letter → run the local ATS check → download and track.
 
 ## Tech stack
 
@@ -83,7 +84,8 @@ bun run screenshot   # Phase 1 stub; Phase 4 captures every screen at 1440x900 v
 | `dev` | `vite dev --port 3000` | Dev server (Vite under Node) |
 | `build` | `vite build` | Production build |
 | `typecheck` | `tsc --noEmit` | Type check |
-| `seed` | `tsx scripts/seed.ts` | Init DB + default settings (Node) |
+| `seed` | `tsx scripts/seed.ts` | Reset job data, ingest the fixture portal, rank all (Node) |
+| `build:sample-resume` | `tsx scripts/build-sample-resume.ts` | Render `fixtures/resume/sample-resume.html` → `sample-resume.pdf` (the /profile upload test file) via the Playwright PDF renderer |
 | `screenshot` | `tsx scripts/screenshot.ts` | Capture screens (stub) |
 | `db:push` | `drizzle-kit push` | Sync schema to DB directly |
 

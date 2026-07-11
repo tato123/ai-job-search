@@ -1,5 +1,5 @@
 import { createServerFn } from '@tanstack/react-start'
-import { desc, eq, sql } from 'drizzle-orm'
+import { desc, eq } from 'drizzle-orm'
 import { getDb } from '~/server/db/db'
 import { applications, jobs } from '~/server/db/schema'
 import type { ApplicationStatus } from '~/server/db/schema'
@@ -74,8 +74,11 @@ export const updateApplicationStatus = createServerFn({ method: 'POST' })
   .handler(async ({ data }): Promise<TrackerRow> => {
     const status = assertStatus(data.status)
     const db = getDb()
+    // Use ISO timestamps everywhere (matches markApplied + the generation
+    // pipeline) so `updatedAt` sorts consistently in the tracker. Mixing ISO
+    // with SQLite's CURRENT_TIMESTAMP space format breaks the text ordering.
     db.update(applications)
-      .set({ status, updatedAt: sql`(CURRENT_TIMESTAMP)` })
+      .set({ status, updatedAt: new Date().toISOString() })
       .where(eq(applications.id, data.id))
       .run()
     return readRow(data.id)
@@ -90,7 +93,7 @@ export const updateApplicationNotes = createServerFn({ method: 'POST' })
     db.update(applications)
       .set({
         notes: trimmed.length > 0 ? trimmed : null,
-        updatedAt: sql`(CURRENT_TIMESTAMP)`,
+        updatedAt: new Date().toISOString(),
       })
       .where(eq(applications.id, data.id))
       .run()
