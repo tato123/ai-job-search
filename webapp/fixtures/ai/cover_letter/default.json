@@ -1,0 +1,11 @@
+{
+  "greeting": "Dear {{company}} Hiring Team,",
+  "paragraphs": [
+    "I'm writing to apply for the {{title}} role at {{company}}. Over the past eight years I've built production web applications end to end — {{topSkills}} on the front end, with Node.js and GraphQL services behind them — and the chance to do that kind of full-stack work on your team is exactly what I'm looking for.",
+    "At Brightwave I led the rebuild of our customer payments dashboard in React and TypeScript, cutting page load time by 45% while the product grew past a million monthly active users. I designed the Node.js and GraphQL services and PostgreSQL data models underneath it, and stood up a shared component library that five squads now build on. I care about the details that make software durable: performance budgets, end-to-end tests, and accessibility to WCAG 2.1 AA.",
+    "Earlier, at Nimbus Analytics, I built data-visualization dashboards in React and D3 for hundreds of enterprise customers and owned features from spec to production in a fully remote team. That mix — front-end craft, real backend depth, and the discipline to ship in a distributed setting — is what I'd bring to {{company}}.",
+    "I'd welcome the chance to talk about how I can help your team. Thank you for considering my application."
+  ],
+  "closing": "Sincerely,",
+  "signature": "{{fullName}}"
+}

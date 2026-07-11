@@ -1,0 +1,83 @@
+{
+  "summary": "Senior full-stack engineer with eight years building and shipping production web applications end to end. Comfortable owning work from data model to interface — {{topSkills}} on the front end, Node.js and GraphQL services behind it — with a track record of improving performance, accessibility, and delivery speed. Excited to bring that range to the {{title}} role at {{company}}.",
+  "headline": "Senior Full-Stack Engineer",
+  "experiences": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Brightwave",
+      "location": "Austin, TX",
+      "startDate": "2021",
+      "endDate": "Present",
+      "current": true,
+      "bullets": [
+        "Led the rebuild of the customer payments dashboard in React and TypeScript, cutting page load time by 45% and serving 1M+ monthly active users.",
+        "Designed and shipped Node.js and GraphQL services behind the billing platform, with PostgreSQL data models sustaining 99.95% uptime.",
+        "Created the team's shared component library and design system, adopted across five product squads.",
+        "Introduced Playwright end-to-end testing and mentored four engineers, raising release confidence and reducing regressions.",
+        "Partnered with product and design on an accessibility overhaul to WCAG 2.1 AA across the core product."
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Nimbus Analytics",
+      "location": "Remote",
+      "startDate": "2018",
+      "endDate": "2021",
+      "bullets": [
+        "Built interactive data-visualization dashboards in React and D3 used by 300+ enterprise customers.",
+        "Developed GraphQL and REST APIs in Node.js over PostgreSQL, improving query performance with Redis caching.",
+        "Set up CI/CD pipelines and containerized services with Docker on AWS.",
+        "Owned features end to end within a fully remote team spread across time zones."
+      ]
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "Copperline Studio",
+      "location": "Austin, TX",
+      "startDate": "2016",
+      "endDate": "2018",
+      "bullets": [
+        "Delivered responsive client web applications in JavaScript, HTML, and CSS for agencies and startups.",
+        "Improved front-end performance and accessibility across a portfolio of marketing sites.",
+        "Translated Figma designs into pixel-accurate, maintainable interfaces alongside designers."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S.",
+      "field": "Computer Science",
+      "institution": "University of Texas at Austin",
+      "startYear": "2012",
+      "endYear": "2016"
+    }
+  ],
+  "orderedSkills": [
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Node.js",
+    "GraphQL",
+    "PostgreSQL",
+    "Next.js",
+    "Redux",
+    "Jest",
+    "Playwright",
+    "REST APIs",
+    "Docker",
+    "AWS",
+    "Redis",
+    "Accessibility (WCAG)",
+    "Tailwind CSS",
+    "CI/CD"
+  ],
+  "certifications": [
+    { "name": "AWS Certified Developer – Associate", "completed": "2022" }
+  ],
+  "tailoringNotes": [
+    "Led with the Brightwave payments-platform work because most senior roles weigh production ownership and scale most heavily.",
+    "Reframed the summary around end-to-end, full-stack delivery to match the {{title}} role at {{company}} rather than a narrow front-end pitch.",
+    "Ordered skills to put React, TypeScript, and Node.js first — the stack these roles most often center on — with supporting tools kept but lower.",
+    "Kept the accessibility and design-system work visible, since it differentiates against candidates who only ship features."
+  ]
+}

@@ -15,6 +15,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ApplicationsIndexRouteImport } from './routes/applications.index'
 import { Route as JobsJobIdRouteImport } from './routes/jobs.$jobId'
 import { Route as ApplicationsAppIdRouteImport } from './routes/applications.$appId'
+import { Route as ApiFilesSplatRouteImport } from './routes/api.files.$'
 
 const SettingsRoute = SettingsRouteImport.update({
   id: '/settings',
@@ -46,6 +47,11 @@ const ApplicationsAppIdRoute = ApplicationsAppIdRouteImport.update({
   path: '/applications/$appId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiFilesSplatRoute = ApiFilesSplatRouteImport.update({
+  id: '/api/files/$',
+  path: '/api/files/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -54,6 +60,7 @@ export interface FileRoutesByFullPath {
   '/applications/$appId': typeof ApplicationsAppIdRoute
   '/jobs/$jobId': typeof JobsJobIdRoute
   '/applications/': typeof ApplicationsIndexRoute
+  '/api/files/$': typeof ApiFilesSplatRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -62,6 +69,7 @@ export interface FileRoutesByTo {
   '/applications/$appId': typeof ApplicationsAppIdRoute
   '/jobs/$jobId': typeof JobsJobIdRoute
   '/applications': typeof ApplicationsIndexRoute
+  '/api/files/$': typeof ApiFilesSplatRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -71,6 +79,7 @@ export interface FileRoutesById {
   '/applications/$appId': typeof ApplicationsAppIdRoute
   '/jobs/$jobId': typeof JobsJobIdRoute
   '/applications/': typeof ApplicationsIndexRoute
+  '/api/files/$': typeof ApiFilesSplatRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -81,6 +90,7 @@ export interface FileRouteTypes {
     | '/applications/$appId'
     | '/jobs/$jobId'
     | '/applications/'
+    | '/api/files/$'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -89,6 +99,7 @@ export interface FileRouteTypes {
     | '/applications/$appId'
     | '/jobs/$jobId'
     | '/applications'
+    | '/api/files/$'
   id:
     | '__root__'
     | '/'
@@ -97,6 +108,7 @@ export interface FileRouteTypes {
     | '/applications/$appId'
     | '/jobs/$jobId'
     | '/applications/'
+    | '/api/files/$'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -106,6 +118,7 @@ export interface RootRouteChildren {
   ApplicationsAppIdRoute: typeof ApplicationsAppIdRoute
   JobsJobIdRoute: typeof JobsJobIdRoute
   ApplicationsIndexRoute: typeof ApplicationsIndexRoute
+  ApiFilesSplatRoute: typeof ApiFilesSplatRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -152,6 +165,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApplicationsAppIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/files/$': {
+      id: '/api/files/$'
+      path: '/api/files/$'
+      fullPath: '/api/files/$'
+      preLoaderRoute: typeof ApiFilesSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -162,6 +182,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApplicationsAppIdRoute: ApplicationsAppIdRoute,
   JobsJobIdRoute: JobsJobIdRoute,
   ApplicationsIndexRoute: ApplicationsIndexRoute,
+  ApiFilesSplatRoute: ApiFilesSplatRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
