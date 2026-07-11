@@ -90,7 +90,7 @@ function ApplicationsPage() {
                 <Th>Company</Th>
                 <Th>Role</Th>
                 <Th>Status</Th>
-                <Th>Applied</Th>
+                <Th>Created</Th>
                 <Th>Last update</Th>
                 <Th className="min-w-[220px]">Notes</Th>
                 <Th className="w-px whitespace-nowrap text-right">View</Th>

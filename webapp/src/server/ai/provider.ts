@@ -298,29 +298,16 @@ export function heuristicRank(input: TaskInput['rank_job']): RankJobResult {
     )
   }
 
-  // --- Honest gaps from missing skills / prominent posting terms ---
+  // --- Honest gaps from missing skills / location fit ---
+  // We deliberately do NOT surface raw tokenized posting words as "gaps": the
+  // heuristic can't tell a real requirement ("Kubernetes") from a stopword,
+  // the company's own name, or a location, so those read as gibberish to a
+  // non-technical user. Only honest, profile-grounded gaps are shown.
   const gaps: string[] = []
   const missingPrimary = primary.filter(
     (s) => !postingContains(postingLower, s),
   )
-  // Prominent posting terms the profile doesn't cover at all.
-  const profileVocab = new Set<string>([
-    ...primary.map((s) => s.toLowerCase()),
-    ...secondary.map((s) => s.toLowerCase()),
-    ...expTerms,
-  ])
-  const uncoveredPostingTerms = [...postingTokens]
-    .filter((t) => t.length >= 4 && !profileVocab.has(t))
-    .sort()
-    .slice(0, 3)
 
-  if (technicalRatio < 0.5 && uncoveredPostingTerms.length > 0) {
-    gaps.push(
-      `The posting emphasizes ${uncoveredPostingTerms.join(
-        ', ',
-      )}, which isn't prominent in your profile.`,
-    )
-  }
   if (!job.remote && logisticsRatio <= 0.4 && jobLoc) {
     gaps.push(
       `The role is based in ${job.location}, which may not match your location preferences.`,

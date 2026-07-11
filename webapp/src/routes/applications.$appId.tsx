@@ -82,7 +82,9 @@ function DocPreview({
       {available ? (
         <iframe
           title={title}
-          src={pdfUrl}
+          // Hide the browser's dark PDF toolbar + thumbnail rail and fit the
+          // page to the card width so the document is actually readable inline.
+          src={`${pdfUrl}#toolbar=0&navpanes=0&view=FitH`}
           className="h-[560px] w-full rounded-b-card bg-zinc-100"
         />
       ) : (

@@ -96,6 +96,36 @@ const STOPWORDS = new Set([
   'deliver', 'delivering', 'ensure', 'ensuring', 'create', 'creating',
   'develop', 'developing', 'support', 'supporting', 'partner', 'partnering',
   'you will', 'we are', 'looking for',
+  // Geographic / time-zone words: real in a posting but useless as a resume
+  // keyword to "cover" (e.g. "US East" time zones surfacing "east"/"est").
+  'east', 'west', 'north', 'south', 'central', 'region', 'regions', 'zone',
+  'zones', 'timezone', 'timezones', 'overlap', 'hours', 'remote', 'onsite',
+  'hybrid', 'office', 'location', 'based', 'anywhere', 'global',
+  // Contraction fragments left behind when an apostrophe splits a word
+  // ("we'll" -> "we","ll") — never a real keyword.
+  'll', 've', 're', 'don', 'doesn', 'didn', 'isn', 'aren', 'wasn', 'weren',
+  'won', 'wouldn', 'couldn', 'shouldn', 'hasn', 'haven', 'hadn',
+])
+
+/**
+ * Canonical display casing for known tech terms so a lowercase mention in the
+ * posting ("rest", "graphql") surfaces as the real term ("REST", "GraphQL")
+ * rather than a scruffy lowercase chip. Every value here must be the SAME
+ * letters as its key (case-only), so it never changes keyword-matching results.
+ */
+const TECH_DISPLAY = new Map<string, string>([
+  ['rest', 'REST'], ['api', 'API'], ['apis', 'APIs'], ['sql', 'SQL'],
+  ['nosql', 'NoSQL'], ['aws', 'AWS'], ['ci', 'CI'], ['cd', 'CD'],
+  ['css', 'CSS'], ['html', 'HTML'], ['ssr', 'SSR'], ['wcag', 'WCAG'],
+  ['grpc', 'gRPC'], ['graphql', 'GraphQL'], ['typescript', 'TypeScript'],
+  ['javascript', 'JavaScript'], ['nodejs', 'NodeJS'],
+  ['postgres', 'Postgres'], ['postgresql', 'PostgreSQL'], ['redis', 'Redis'],
+  ['kafka', 'Kafka'], ['docker', 'Docker'], ['kubernetes', 'Kubernetes'],
+  ['python', 'Python'], ['react', 'React'], ['redux', 'Redux'],
+  ['tailwind', 'Tailwind'],
+  ['figma', 'Figma'], ['playwright', 'Playwright'], ['cypress', 'Cypress'],
+  ['jest', 'Jest'], ['webpack', 'Webpack'], ['vite', 'Vite'],
+  ['terraform', 'Terraform'], ['git', 'Git'], ['websockets', 'WebSockets'],
 ])
 
 /** Common technology / capability terms worth preferring when capitalized. */
@@ -157,7 +187,9 @@ export function extractKeywords(postingText: string, limit = 15): string[] {
     if (capCount.get(lower)) score += 1.5 // proper noun / product name signal
     if (TECH_HINTS.has(lower.replace(/[.+#]/g, ''))) score += 2.5
     if (lower.length >= 6) score += 0.25
-    unigrams.push({ term: display.get(lower) ?? lower, score })
+    const shown =
+      TECH_DISPLAY.get(lower.replace(/[.+#]/g, '')) ?? display.get(lower) ?? lower
+    unigrams.push({ term: shown, score })
   }
 
   // --- Bigrams: capture multi-word phrases like "design system" ---
