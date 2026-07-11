@@ -90,6 +90,15 @@ const STOPWORDS = new Set([
   'may', 'candidate', 'candidates', 'company', 'companies', 'position',
   'opportunity', 'responsibilities', 'requirements', 'preferred', 'required',
   'nice', 'bonus', 'day', 'days', 'week', 'month', 'time', 'people',
+  // Generic role / seniority / section words: real in a posting but noise as a
+  // resume keyword to "cover" (they name the role or a posting section, not a
+  // skill). These also keep title-fragment bigrams like "senior full" / "stack
+  // engineer" from forming, while leaving the real "full stack" phrase intact.
+  'senior', 'junior', 'staff', 'principal', 'engineer', 'engineers',
+  'developer', 'developers', 'benefits', 'benefit', 'end', 'ends',
+  // "CI"/"CD" fall out of tokenizing "CI/CD" on the slash — two-letter
+  // fragments that read as noise rather than a coverable skill term.
+  'ci', 'cd',
   // Generic posting verbs / filler that add no matching signal
   'hiring', 'hire', 'build', 'building', 'improve', 'improving', 'own', 'owning',
   'drive', 'driving', 'lead', 'leading', 'important', 'core', 'ideal', 'key',
@@ -115,7 +124,7 @@ const STOPWORDS = new Set([
  */
 const TECH_DISPLAY = new Map<string, string>([
   ['rest', 'REST'], ['api', 'API'], ['apis', 'APIs'], ['sql', 'SQL'],
-  ['nosql', 'NoSQL'], ['aws', 'AWS'], ['ci', 'CI'], ['cd', 'CD'],
+  ['nosql', 'NoSQL'], ['aws', 'AWS'],
   ['css', 'CSS'], ['html', 'HTML'], ['ssr', 'SSR'], ['wcag', 'WCAG'],
   ['grpc', 'gRPC'], ['graphql', 'GraphQL'], ['typescript', 'TypeScript'],
   ['javascript', 'JavaScript'], ['nodejs', 'NodeJS'],
@@ -134,7 +143,7 @@ const TECH_HINTS = new Set([
   'postgresql', 'redux', 'next', 'nextjs', 'aws', 'docker', 'kubernetes',
   'python', 'go', 'rust', 'java', 'css', 'html', 'sass', 'tailwind', 'jest',
   'playwright', 'cypress', 'webpack', 'vite', 'rest', 'api', 'apis', 'sql',
-  'nosql', 'redis', 'kafka', 'terraform', 'ci', 'cd', 'git', 'figma',
+  'nosql', 'redis', 'kafka', 'terraform', 'git', 'figma',
   'accessibility', 'wcag', 'ssr', 'microservices', 'grpc', 'websockets',
 ])
 
@@ -261,6 +270,29 @@ function contains(haystackLower: string, needle: string): boolean {
   )
 }
 
+/** Strip everything but letters/digits, lowercased (for separator-tolerant
+ *  matching so "Node.js" ≈ "NodeJS" and "Full-Stack" ≈ "Full Stack"). */
+function collapse(s: string): string {
+  return s.toLowerCase().replace(/[^a-z0-9]+/g, '')
+}
+
+/**
+ * Does the CV contain this keyword? Strict word/phrase match first; falling
+ * back to a punctuation/space-insensitive collapse so separator variants
+ * ("Node.js" vs "NodeJS", "Full-Stack" vs "Full Stack") count as covered.
+ * The collapse fallback is gated on length ≥ 6 so short terms can't match
+ * inside unrelated words.
+ */
+function keywordCovered(
+  haystackLower: string,
+  haystackCollapsed: string,
+  term: string,
+): boolean {
+  if (contains(haystackLower, term)) return true
+  const t = collapse(term)
+  return t.length >= 6 && haystackCollapsed.includes(t)
+}
+
 // ---------------------------------------------------------------------------
 // Public entry point
 // ---------------------------------------------------------------------------
@@ -271,6 +303,7 @@ export async function scanCv(input: ScanInput): Promise<AtsReport> {
   // Collapse whitespace runs so matches survive pdftotext's -layout spacing
   // (e.g. a large heading extracts as "Alex     Morgan").
   const lower = text.replace(/\s+/g, ' ').toLowerCase()
+  const collapsed = collapse(text)
   const extractedChars = text.trim().length
 
   const checks: AtsCheck[] = []
@@ -353,7 +386,7 @@ export async function scanCv(input: ScanInput): Promise<AtsReport> {
   // Keyword coverage -------------------------------------------------------
   const terms = extractKeywords(input.postingText, 15)
   const keywords: AtsKeyword[] = terms.map((term) => {
-    const inCv = available && contains(lower, term)
+    const inCv = available && keywordCovered(lower, collapsed, term)
     return { term, inPosting: true, inCv, covered: inCv }
   })
 

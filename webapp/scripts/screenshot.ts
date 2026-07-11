@@ -225,10 +225,17 @@ async function run(browser: Browser) {
   await sleep(500)
   await shot(page, '07-application-view')
 
-  // 08 — scroll to the ATS report card
-  await page
-    .getByText('Applicant tracking check')
-    .scrollIntoViewIfNeeded()
+  // 08 — scroll the ATS card to the top of the viewport so the parseability
+  // checks AND the keyword coverage table are both in frame. (A plain
+  // scrollIntoViewIfNeeded leaves the card header barely peeking at the bottom
+  // edge, framing 08 identically to 07.) settle() resets scroll to 0, so we
+  // scroll AFTER it and screenshot without another settle.
+  await page.getByText('Applicant tracking check').evaluate((el) => {
+    const card = el.closest('.rounded-card') ?? el
+    card.scrollIntoView({ block: 'start', behavior: 'instant' })
+    // Nudge up so the card's top edge and a little context show, not flush top.
+    window.scrollBy(0, -32)
+  })
   await sleep(1_200)
   await shot(page, '08-ats-report')
 

@@ -473,6 +473,9 @@ function JobCard({
   onStatus: (jobId: number, status: TriageStatus) => void
 }) {
   const dismissed = job.status === 'dismissed'
+  // A job with a generated/sent application is already actioned — offering
+  // Shortlist/Dismiss on it is contradictory, so we lead with the detail CTA.
+  const actioned = job.status === 'generated' || job.status === 'applied'
   const deadlineDays = daysUntil(job.deadline)
   const urgent =
     deadlineDays !== null && deadlineDays >= 0 && deadlineDays < 7
@@ -574,7 +577,7 @@ function JobCard({
               >
                 Restore
               </Button>
-            ) : (
+            ) : actioned ? null : (
               <>
                 <Button
                   size="sm"
@@ -610,10 +613,10 @@ function JobCard({
             <Link to="/jobs/$jobId" params={{ jobId: String(job.jobId) }}>
               <Button
                 size="sm"
-                variant="ghost"
+                variant={actioned ? 'primary' : 'ghost'}
                 rightIcon={<ArrowRight className="h-3.5 w-3.5" />}
               >
-                View details
+                {actioned ? 'View application' : 'View details'}
               </Button>
             </Link>
           </div>

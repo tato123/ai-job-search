@@ -232,8 +232,9 @@ function JobDetailPage() {
       </div>
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-        {/* Left: posting */}
-        <div className="lg:col-span-2">
+        {/* Left: posting + strengths/gaps (one continuous column so the
+            right rail's height never leaves a dead gap under the posting) */}
+        <div className="space-y-6 lg:col-span-2">
           <Card>
             <CardBody>
               <div className="mb-3 flex items-center justify-between">
@@ -256,6 +257,48 @@ function JobDetailPage() {
               </div>
             </CardBody>
           </Card>
+
+          {/* Strengths & gaps */}
+          {match && (match.strengths.length > 0 || match.gaps.length > 0) && (
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {match.strengths.length > 0 && (
+                <Card>
+                  <CardBody>
+                    <h2 className="mb-3 flex items-center gap-2 text-sm font-semibold text-zinc-800">
+                      <ThumbsUp className="h-4 w-4 text-score-strong" />
+                      What's working in your favor
+                    </h2>
+                    <ul className="space-y-2">
+                      {match.strengths.map((s, i) => (
+                        <li key={i} className="flex items-start gap-2 text-sm text-zinc-700">
+                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-score-strong" />
+                          {s}
+                        </li>
+                      ))}
+                    </ul>
+                  </CardBody>
+                </Card>
+              )}
+              {match.gaps.length > 0 && (
+                <Card>
+                  <CardBody>
+                    <h2 className="mb-3 flex items-center gap-2 text-sm font-semibold text-zinc-800">
+                      <AlertTriangle className="h-4 w-4 text-score-moderate" />
+                      Worth a closer look
+                    </h2>
+                    <ul className="space-y-2">
+                      {match.gaps.map((g, i) => (
+                        <li key={i} className="flex items-start gap-2 text-sm text-zinc-700">
+                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-score-moderate" />
+                          {g}
+                        </li>
+                      ))}
+                    </ul>
+                  </CardBody>
+                </Card>
+              )}
+            </div>
+          )}
         </div>
 
         {/* Right: match + generate */}
@@ -339,48 +382,6 @@ function JobDetailPage() {
           </Card>
         </div>
       </div>
-
-      {/* Strengths & gaps */}
-      {match && (match.strengths.length > 0 || match.gaps.length > 0) && (
-        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
-          {match.strengths.length > 0 && (
-            <Card>
-              <CardBody>
-                <h2 className="mb-3 flex items-center gap-2 text-sm font-semibold text-zinc-800">
-                  <ThumbsUp className="h-4 w-4 text-score-strong" />
-                  What's working in your favor
-                </h2>
-                <ul className="space-y-2">
-                  {match.strengths.map((s, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-zinc-700">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-score-strong" />
-                      {s}
-                    </li>
-                  ))}
-                </ul>
-              </CardBody>
-            </Card>
-          )}
-          {match.gaps.length > 0 && (
-            <Card>
-              <CardBody>
-                <h2 className="mb-3 flex items-center gap-2 text-sm font-semibold text-zinc-800">
-                  <AlertTriangle className="h-4 w-4 text-score-moderate" />
-                  Worth a closer look
-                </h2>
-                <ul className="space-y-2">
-                  {match.gaps.map((g, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-zinc-700">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-score-moderate" />
-                      {g}
-                    </li>
-                  ))}
-                </ul>
-              </CardBody>
-            </Card>
-          )}
-        </div>
-      )}
     </>
   )
 }
