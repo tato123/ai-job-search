@@ -1,0 +1,20 @@
+{
+  "scores": {
+    "technical": 90,
+    "experience": 83,
+    "logistics": 84,
+    "career": 80
+  },
+  "overall": 85,
+  "verdict": "strong",
+  "strengths": [
+    "Expert-level React and TypeScript is the heart of this role, and it's the heart of your experience — you can speak to UI craft and component architecture with authority.",
+    "The role is based in Austin with a hybrid schedule, which matches your location, and leading a shared component library plays to your strengths.",
+    "Mentoring two mid-level engineers is a natural fit for someone at your seniority who's ready to shape how a team builds."
+  ],
+  "gaps": [
+    "This is a frontend-only role, so your Node.js and backend depth would go largely unused — worth deciding whether you want to narrow to the front end for now.",
+    "They value data-visualization experience (D3, Recharts) and building a design system from scratch; if those are lighter areas for you, prepare concrete examples of the closest work you've done."
+  ],
+  "summary": "Great fit — a senior React and TypeScript role in Austin that matches your craft, though it leans frontend-only."
+}

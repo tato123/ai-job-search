@@ -1,0 +1,20 @@
+{
+  "scores": {
+    "technical": 34,
+    "experience": 44,
+    "logistics": 38,
+    "career": 40
+  },
+  "overall": 38,
+  "verdict": "weak",
+  "strengths": [
+    "The senior engineering rigor you bring — code review, testing, owning features, working with designers — translates to any strong product team.",
+    "You clearly care about UI quality and polished user experiences, which this team also prizes."
+  ],
+  "gaps": [
+    "This is a deeply native iOS role built on Swift, SwiftUI, and UIKit, and native mobile development isn't part of your background — that's the core of the job, not a nice-to-have.",
+    "The position is fully on-site in San Francisco five days a week, which conflicts with your Austin base and remote preference.",
+    "They expect a portfolio of shipped App Store apps, which a web-focused engineer typically won't have."
+  ],
+  "summary": "Not a fit — a native iOS role in a language and platform outside your experience, and on-site in San Francisco."
+}

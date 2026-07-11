@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "technical": 53,
+    "experience": 61,
+    "logistics": 95,
+    "career": 56
+  },
+  "overall": 56,
+  "verdict": "moderate",
+  "strengths": [
+    "Your experience designing REST APIs and relational schemas is directly relevant — that's the backbone of this role regardless of language.",
+    "Strong SQL and a quality-first, well-tested approach are exactly what they're asking for.",
+    "Fully remote with a light-meeting, strong-writing culture suits how you like to work."
+  ],
+  "gaps": [
+    "The stack is Python and Django, not your primary Node.js and TypeScript — you'd be doing solid backend work but in a language that isn't your day-to-day.",
+    "The role centers on data ingestion and ETL pipelines (Celery, Airflow), which is a different emphasis from product feature work.",
+    "There's very little frontend here, so your React strengths wouldn't come into play."
+  ],
+  "summary": "Worth a look — your API and database instincts transfer, but the Python/Django and data-pipeline focus pulls away from your core stack."
+}
