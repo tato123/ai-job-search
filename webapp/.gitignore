@@ -17,3 +17,7 @@ node_modules/
 # OS / editor
 .DS_Store
 *.log
+
+# Screenshots are committed (used in the PR) — override the root *.png ignore.
+!screenshots/
+!screenshots/*.png
