@@ -32,6 +32,8 @@ export interface ScanInput {
   pdfPath: string
   /** Posting text (title + description) to mine keywords from. */
   postingText: string
+  /** Hiring company name — its tokens are excluded from keyword mining. */
+  company?: string
   /** Candidate contact facts to verify are literally present. */
   fullName: string
   email: string
@@ -90,6 +92,9 @@ const STOPWORDS = new Set([
   'may', 'candidate', 'candidates', 'company', 'companies', 'position',
   'opportunity', 'responsibilities', 'requirements', 'preferred', 'required',
   'nice', 'bonus', 'day', 'days', 'week', 'month', 'time', 'people',
+  // Overly-generic posting nouns: they name what most teams build, not a
+  // coverable skill, so they read as noise as a resume keyword.
+  'features', 'feature', 'product', 'products',
   // Generic role / seniority / section words: real in a posting but noise as a
   // resume keyword to "cover" (they name the role or a posting section, not a
   // skill). These also keep title-fragment bigrams like "senior full" / "stack
@@ -170,16 +175,28 @@ function tokenize(text: string): Array<{ lower: string; raw: string }> {
  * Extract the top `limit` salient single-word + two-word terms from posting
  * text. Deterministic: term frequency, boosted for capitalized tech terms and
  * repeated bigrams; stopwords removed. Same input always yields the same list.
+ *
+ * `companyName` (e.g. "Northwind Labs") is tokenized and excluded so the
+ * employer's own name never surfaces as a coverable keyword ("Northwind",
+ * "Labs") — a resume can't be graded on repeating who is hiring.
  */
-export function extractKeywords(postingText: string, limit = 15): string[] {
+export function extractKeywords(
+  postingText: string,
+  limit = 15,
+  companyName = '',
+): string[] {
   const tokens = tokenize(postingText)
+
+  // Employer-name fragments to exclude from keyword mining.
+  const excluded = new Set<string>()
+  for (const { lower } of tokenize(companyName)) excluded.add(lower)
 
   // --- Unigram term frequency + capitalization / tech boost ---
   const freq = new Map<string, number>()
   const capCount = new Map<string, number>()
   const display = new Map<string, string>() // canonical display form
   for (const { lower, raw } of tokens) {
-    if (STOPWORDS.has(lower)) continue
+    if (STOPWORDS.has(lower) || excluded.has(lower)) continue
     if (/^\d+$/.test(lower)) continue
     freq.set(lower, (freq.get(lower) ?? 0) + 1)
     const isCap = /^[A-Z]/.test(raw)
@@ -207,6 +224,7 @@ export function extractKeywords(postingText: string, limit = 15): string[] {
     const a = tokens[i]
     const b = tokens[i + 1]
     if (STOPWORDS.has(a.lower) || STOPWORDS.has(b.lower)) continue
+    if (excluded.has(a.lower) || excluded.has(b.lower)) continue
     if (/^\d+$/.test(a.lower) || /^\d+$/.test(b.lower)) continue
     const key = `${a.lower} ${b.lower}`
     const disp = `${a.raw} ${b.raw}`
@@ -384,7 +402,7 @@ export async function scanCv(input: ScanInput): Promise<AtsReport> {
   })
 
   // Keyword coverage -------------------------------------------------------
-  const terms = extractKeywords(input.postingText, 15)
+  const terms = extractKeywords(input.postingText, 15, input.company ?? '')
   const keywords: AtsKeyword[] = terms.map((term) => {
     const inCv = available && keywordCovered(lower, collapsed, term)
     return { term, inPosting: true, inCv, covered: inCv }

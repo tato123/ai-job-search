@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useRef, useState } from 'react'
+import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
 import {
   AlertCircle,
@@ -67,6 +67,57 @@ function Field({
       <span className={labelClass}>{label}</span>
       {children}
     </label>
+  )
+}
+
+/**
+ * A textarea that grows to fit its content instead of clipping or forcing an
+ * inner scrollbar. It measures `scrollHeight` on mount and whenever `value`
+ * changes (including programmatic changes from a resume extraction), so
+ * extracted text is always fully visible without manual dragging.
+ */
+function AutoGrowTextarea({
+  value,
+  onChange,
+  className,
+  minRows = 2,
+  placeholder,
+}: {
+  value: string
+  onChange: (value: string) => void
+  className?: string
+  minRows?: number
+  placeholder?: string
+}) {
+  const ref = useRef<HTMLTextAreaElement>(null)
+
+  const resize = useCallback(() => {
+    const el = ref.current
+    if (!el) return
+    el.style.height = 'auto'
+    // With `box-sizing: border-box`, height includes the border but
+    // `scrollHeight` does not — add the vertical border back so the content
+    // isn't clipped by the border width.
+    const borderY = el.offsetHeight - el.clientHeight
+    el.style.height = `${el.scrollHeight + borderY}px`
+  }, [])
+
+  useLayoutEffect(() => {
+    resize()
+  }, [value, resize])
+
+  return (
+    <textarea
+      ref={ref}
+      className={cn('resize-none overflow-hidden', className)}
+      rows={minRows}
+      value={value}
+      placeholder={placeholder}
+      onChange={(e) => {
+        onChange(e.target.value)
+        resize()
+      }}
+    />
   )
 }
 
@@ -518,11 +569,12 @@ function SummarySection({
       title="Summary"
       description="A few sentences describing your experience and what you're looking for."
     >
-      <textarea
-        className={cn(inputClass, 'min-h-28 resize-y leading-relaxed')}
+      <AutoGrowTextarea
+        className={cn(inputClass, 'min-h-28 leading-relaxed')}
+        minRows={3}
         value={profile.summary}
         placeholder="Experienced engineer with a track record of…"
-        onChange={(e) => patch({ summary: e.target.value })}
+        onChange={(summary) => patch({ summary })}
       />
     </SectionCard>
   )
@@ -685,12 +737,11 @@ function ExperienceEditor({
         {exp.bullets.map((bullet, i) => (
           <div key={i} className="flex items-start gap-2">
             <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-accent/50" />
-            <textarea
-              className={cn(inputClass, 'min-h-10 resize-y py-2 leading-snug')}
-              rows={2}
+            <AutoGrowTextarea
+              className={cn(inputClass, 'min-h-10 py-2 leading-snug')}
               value={bullet}
               placeholder="Describe an achievement or responsibility…"
-              onChange={(e) => setBullet(i, e.target.value)}
+              onChange={(value) => setBullet(i, value)}
             />
             <IconButton label="Remove highlight" onClick={() => removeBullet(i)}>
               <X className="h-4 w-4" />
@@ -856,13 +907,11 @@ function EducationSection({
                     </Field>
                   </div>
                   <Field label="Details" className="sm:col-span-2">
-                    <input
-                      className={inputClass}
+                    <AutoGrowTextarea
+                      className={cn(inputClass, 'min-h-10 py-2 leading-snug')}
                       value={edu.details ?? ''}
                       placeholder="Honours, thesis, relevant coursework…"
-                      onChange={(e) =>
-                        update(idx, { ...edu, details: e.target.value })
-                      }
+                      onChange={(details) => update(idx, { ...edu, details })}
                     />
                   </Field>
                 </div>

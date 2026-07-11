@@ -77,7 +77,7 @@ const GENERATE_STEPS = [
   'Tailoring your resume',
   'Writing your cover letter',
   'Creating PDFs',
-  'Checking ATS readability',
+  'Checking it reads cleanly to hiring software',
 ]
 
 function GenerateProgress({ activeStep, done }: { activeStep: number; done: boolean }) {

@@ -210,6 +210,7 @@ export async function generateApplication(
   const atsReport = await scanCv({
     pdfPath: cvPdfPath,
     postingText: `${job.title}\n${job.description}`,
+    company: job.company,
     fullName: profile.fullName,
     email: profile.email,
     phone: profile.phone,

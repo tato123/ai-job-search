@@ -115,7 +115,7 @@ function AtsReportCard({ report }: { report: AtsReport }) {
               Applicant tracking check
             </h2>
             <p className="mt-1 text-sm text-zinc-500">
-              How cleanly your resume reads to the software employers use to screen applications.
+              How easily the hiring software employers use can read your resume.
             </p>
           </div>
           <div className="text-right">
