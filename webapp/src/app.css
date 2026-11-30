@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+/*
+ * JobPilot design system (SPEC §7) — Tailwind v4 CSS-first config.
+ * Light theme only. Tokens exposed via @theme become Tailwind utilities
+ * (e.g. --color-accent -> bg-accent, text-accent).
+ */
+@theme {
+  /* Surfaces */
+  --color-canvas: #fafafa; /* zinc-50 page background */
+  --color-surface: #ffffff; /* card background */
+  --color-border: #e4e4e7; /* zinc-200 card borders */
+
+  /* Brand accent — indigo-600 for primary actions */
+  --color-accent: #4f46e5; /* indigo-600 */
+  --color-accent-hover: #4338ca; /* indigo-700 */
+  --color-accent-soft: #eef2ff; /* indigo-50 active-nav tint */
+  --color-accent-softer: #e0e7ff; /* indigo-100 */
+  --color-accent-text: #4338ca; /* indigo-700 text on soft bg */
+
+  /* Score colors */
+  --color-score-strong: #059669; /* emerald-600  (>= 75) */
+  --color-score-strong-bg: #ecfdf5; /* emerald-50 */
+  --color-score-moderate: #d97706; /* amber-600   (50-74) */
+  --color-score-moderate-bg: #fffbeb; /* amber-50 */
+  --color-score-weak: #dc2626; /* red-600     (< 50) */
+  --color-score-weak-bg: #fef2f2; /* red-50 */
+
+  /* Typography scale helpers */
+  --text-heading: var(--color-zinc-900);
+  --text-muted: var(--color-zinc-500);
+
+  /* Radius + layout */
+  --radius-card: 12px;
+  --spacing-sidebar: 232px;
+  --spacing-gutter: 32px;
+  --spacing-card: 24px;
+  --spacing-content: 1100px;
+
+  /* System font stack per SPEC §7 */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-zinc-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}

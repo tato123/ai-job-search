@@ -1,0 +1,82 @@
+{
+  "summary": "Senior full-stack engineer with nine years building and shipping production web applications end to end. Comfortable owning work from data model to interface — {{topSkills}} on the front end, Node.js services and PostgreSQL behind them — with a track record of improving performance, reliability, and delivery speed. Excited to bring that range to the {{title}} role at {{company}}.",
+  "headline": "Senior Full-Stack Engineer",
+  "experiences": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Meridian Software",
+      "location": "Austin, TX",
+      "startDate": "Mar 2021",
+      "endDate": "Present",
+      "current": true,
+      "bullets": [
+        "Own the customer-facing analytics product end to end — a React and TypeScript front end backed by Node.js services and PostgreSQL, used by 40,000+ monthly active users.",
+        "Designed the relational schema and reporting service that cut p95 query latency from 4.2s to under 600ms with incremental materialized views.",
+        "Introduced a typed API layer with tRPC and Zod, removing a class of client/server contract bugs and speeding up delivery.",
+        "Run the team's code-review practice, mentor four engineers, and migrated deployment to AWS ECS with Terraform, cutting release time from 45 minutes to 8."
+      ]
+    },
+    {
+      "title": "Full-Stack Engineer",
+      "company": "Loop & Ladder",
+      "location": "Remote",
+      "startDate": "Jun 2018",
+      "endDate": "Feb 2021",
+      "current": false,
+      "bullets": [
+        "Second engineering hire; built core scheduling and billing features across React, Node.js/Express, and PostgreSQL, growing the product from prototype to 3,000 paying teams.",
+        "Implemented Stripe billing, usage metering, and a self-serve onboarding flow that lifted trial-to-paid conversion by 18%.",
+        "Set up the company's first CI/CD pipeline and automated test suite (Jest, Playwright), taking releases from weekly to daily."
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "company": "Brightwork Digital Agency",
+      "location": "Austin, TX",
+      "startDate": "Aug 2015",
+      "endDate": "May 2018",
+      "current": false,
+      "bullets": [
+        "Delivered 20+ client web applications with React, Node.js, and PostgreSQL, from e-commerce storefronts to booking systems.",
+        "Built reusable component libraries and project scaffolding that cut new-project setup from days to hours.",
+        "Introduced automated accessibility and performance checks into the agency's build process."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS",
+      "field": "Computer Science",
+      "institution": "The University of Texas at Austin",
+      "startYear": "2011",
+      "endYear": "2015",
+      "details": "Graduated with honors. Coursework in distributed systems, databases, and human-computer interaction."
+    }
+  ],
+  "orderedSkills": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "JavaScript",
+    "REST APIs",
+    "GraphQL",
+    "AWS",
+    "Docker",
+    "CI/CD",
+    "Next.js",
+    "Jest",
+    "Playwright",
+    "System design"
+  ],
+  "certifications": [
+    { "name": "AWS Certified Solutions Architect – Associate", "completed": "2022" },
+    { "name": "MongoDB Certified Developer Associate", "completed": "2020" }
+  ],
+  "tailoringNotes": [
+    "Led with the Meridian Software work because most senior roles weigh production ownership and scale most heavily.",
+    "Reframed the summary around end-to-end, full-stack delivery to match the {{title}} role at {{company}} rather than a narrow pitch.",
+    "Ordered skills to put TypeScript, React, Node.js, and PostgreSQL first — the stack these roles most often center on — with supporting tools kept but lower.",
+    "Kept the reusable-component and accessibility work visible, since it differentiates against candidates who only ship features."
+  ]
+}

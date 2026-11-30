@@ -1,0 +1,11 @@
+{
+  "greeting": "Dear Brightwave Hiring Team,",
+  "paragraphs": [
+    "I'm excited to apply for the Senior Frontend Engineer role at Brightwave. Front-end craft — fast, accessible React and TypeScript interfaces and the reusable components that keep them consistent — is the part of the job I care about most, and it's where I've spent nine years getting good.",
+    "At Meridian Software I lead the front end of our customer-facing analytics dashboard, a React and TypeScript app used by 40,000+ people. I tune render performance for large datasets, partner closely with product and design to turn requirements into polished, responsive interfaces, and mentor four engineers while running our code-review practice. Earlier, at Brightwork Digital Agency, I built reusable component libraries that cut new-project setup from days to hours and introduced automated accessibility and performance checks into the build.",
+    "I'll be candid that heavy data-visualization work in D3 and building a design system entirely from scratch are lighter areas for me than the core React and component work — but the analytics dashboards I've shipped and the component libraries I've built are close, real experience I'd be glad to walk through. Brightwave's climate mission and hybrid setup in Austin, where I'm based, make this especially appealing.",
+    "I'd welcome the chance to talk about the front-end work at Brightwave and how I can contribute. Thank you for considering my application."
+  ],
+  "closing": "Sincerely,",
+  "signature": "Alex Morgan"
+}

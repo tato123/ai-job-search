@@ -1,0 +1,23 @@
+# Runtime artifacts (db, uploads, generated pdfs) — never committed
+data/
+
+# Build output
+.output/
+.vinxi/
+.tanstack/
+dist/
+
+# Deps
+node_modules/
+
+# NOTE: src/routeTree.gen.ts is intentionally committed (not ignored) so that
+# `bun run typecheck` works without first booting the dev server. It is
+# regenerated automatically whenever vite dev/build runs.
+
+# OS / editor
+.DS_Store
+*.log
+
+# Screenshots are committed (used in the PR) — override the root *.png ignore.
+!screenshots/
+!screenshots/*.png

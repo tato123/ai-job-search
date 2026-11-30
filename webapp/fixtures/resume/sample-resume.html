@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alex Morgan — Resume</title>
+    <style>
+      /*
+       * Sample resume for the JobPilot upload test (persona: Alex Morgan).
+       * Single column, Letter size, print-ready, ATS-friendly: contact details
+       * are literal text (no icon-only glyphs), no multi-column layout or tables
+       * for core content. Phase 3 renders this to fixtures/resume/sample-resume.pdf.
+       */
+      @page {
+        size: Letter;
+        margin: 0.6in 0.7in;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        color: #1a1a1a;
+        font-size: 10.5pt;
+        line-height: 1.42;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .page {
+        max-width: 7.1in;
+        margin: 0 auto;
+        padding: 0.2in 0;
+      }
+
+      header {
+        border-bottom: 2px solid #1a1a1a;
+        padding-bottom: 12px;
+        margin-bottom: 16px;
+      }
+
+      h1 {
+        font-size: 22pt;
+        letter-spacing: 0.4px;
+        margin: 0 0 2px;
+        font-weight: 700;
+      }
+
+      .headline {
+        font-size: 11pt;
+        color: #4f46e5;
+        font-weight: 600;
+        margin: 0 0 8px;
+      }
+
+      .contact {
+        font-size: 9.5pt;
+        color: #333;
+      }
+
+      .contact span {
+        white-space: nowrap;
+      }
+
+      .contact .sep {
+        color: #b0b0b0;
+        margin: 0 7px;
+      }
+
+      section {
+        margin-bottom: 15px;
+      }
+
+      h2 {
+        font-size: 10.5pt;
+        text-transform: uppercase;
+        letter-spacing: 1.1px;
+        color: #1a1a1a;
+        border-bottom: 1px solid #d4d4d8;
+        padding-bottom: 3px;
+        margin: 0 0 9px;
+        font-weight: 700;
+      }
+
+      p {
+        margin: 0 0 6px;
+      }
+
+      .summary {
+        color: #2a2a2a;
+      }
+
+      .job {
+        margin-bottom: 12px;
+      }
+
+      .job:last-child {
+        margin-bottom: 0;
+      }
+
+      .job-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+
+      .job-title {
+        font-weight: 700;
+        font-size: 10.5pt;
+      }
+
+      .job-company {
+        font-weight: 600;
+        color: #4f46e5;
+      }
+
+      .job-meta {
+        font-size: 9pt;
+        color: #666;
+        white-space: nowrap;
+        text-align: right;
+      }
+
+      ul {
+        margin: 5px 0 0;
+        padding-left: 17px;
+      }
+
+      li {
+        margin-bottom: 3px;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        row-gap: 5px;
+        column-gap: 12px;
+      }
+
+      .skills-grid dt {
+        font-weight: 700;
+        color: #333;
+      }
+
+      .skills-grid dd {
+        margin: 0;
+        color: #2a2a2a;
+      }
+
+      .edu-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+
+      .edu-degree {
+        font-weight: 700;
+      }
+
+      .edu-school {
+        color: #4f46e5;
+        font-weight: 600;
+      }
+
+      .two-col {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .two-col > div {
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <h1>Alex Morgan</h1>
+        <p class="headline">Senior Full-Stack Engineer</p>
+        <p class="contact">
+          <span>alex.morgan@example.com</span>
+          <span class="sep">|</span>
+          <span>+1 555 014 2288</span>
+          <span class="sep">|</span>
+          <span>Austin, TX</span>
+          <span class="sep">|</span>
+          <span>linkedin.com/in/alexmorgan-dev</span>
+          <span class="sep">|</span>
+          <span>github.com/alexmorgan</span>
+        </p>
+      </header>
+
+      <section>
+        <h2>Summary</h2>
+        <p class="summary">
+          Senior full-stack engineer with 9 years building and scaling web
+          products end to end. Comfortable owning a feature from database schema
+          to production UI, with deep experience in TypeScript, React and Node.js
+          on PostgreSQL and AWS. Known for shipping reliably, mentoring engineers,
+          and turning ambiguous product ideas into well-tested, maintainable
+          software.
+        </p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+
+        <div class="job">
+          <div class="job-head">
+            <div>
+              <span class="job-title">Senior Full-Stack Engineer</span>,
+              <span class="job-company">Meridian Software</span>
+            </div>
+            <div class="job-meta">Austin, TX · 2019 – Present</div>
+          </div>
+          <ul>
+            <li>
+              Lead engineer on the customer-facing analytics platform, a
+              TypeScript + React front end backed by a Node.js and PostgreSQL API
+              serving 40,000+ daily active users.
+            </li>
+            <li>
+              Designed and shipped a real-time reporting service on AWS (ECS,
+              Lambda, RDS), cutting median dashboard load time from 4.1s to 900ms.
+            </li>
+            <li>
+              Introduced an automated testing and CI pipeline (Jest, Playwright,
+              GitHub Actions) that raised coverage from 34% to 82% and cut
+              production regressions by roughly 60%.
+            </li>
+            <li>
+              Mentored four mid-level engineers and ran the team's code-review and
+              architecture-review practices.
+            </li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-head">
+            <div>
+              <span class="job-title">Full-Stack Engineer</span>,
+              <span class="job-company">Brightline Labs</span>
+            </div>
+            <div class="job-meta">Remote · 2016 – 2019</div>
+          </div>
+          <ul>
+            <li>
+              Built core features for a B2B scheduling product using React,
+              Node.js and PostgreSQL, growing the codebase from MVP to its first
+              1,000 paying teams.
+            </li>
+            <li>
+              Migrated a monolithic Express API toward a modular service layer,
+              improving deploy safety and reducing mean time to recovery.
+            </li>
+            <li>
+              Partnered directly with product and design to scope, estimate and
+              deliver a redesigned onboarding flow that lifted activation by 18%.
+            </li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-head">
+            <div>
+              <span class="job-title">Software Engineer</span>,
+              <span class="job-company">Cobalt Interactive</span>
+            </div>
+            <div class="job-meta">Austin, TX · 2015 – 2016</div>
+          </div>
+          <ul>
+            <li>
+              Developed responsive web applications in JavaScript and early React
+              for agency clients across retail and healthcare.
+            </li>
+            <li>
+              Wrote REST APIs in Node.js and integrated third-party payment and
+              messaging providers.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <dl class="skills-grid">
+          <dt>Languages</dt>
+          <dd>TypeScript, JavaScript, SQL, HTML, CSS</dd>
+          <dt>Front end</dt>
+          <dd>React, Next.js, Redux, Tailwind CSS, Playwright</dd>
+          <dt>Back end</dt>
+          <dd>Node.js, Express, REST APIs, PostgreSQL, Redis</dd>
+          <dt>Cloud &amp; DevOps</dt>
+          <dd>AWS (ECS, Lambda, RDS, S3), Docker, GitHub Actions, CI/CD</dd>
+          <dt>Practices</dt>
+          <dd>Test-driven development, code review, agile delivery, mentoring</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="edu-head">
+          <div>
+            <span class="edu-degree">B.S. in Computer Science</span>,
+            <span class="edu-school">The University of Texas at Austin</span>
+          </div>
+          <div class="job-meta">2011 – 2015</div>
+        </div>
+        <p style="margin-top: 4px; color: #444;">
+          Graduated with honors. Coursework in algorithms, databases, distributed
+          systems and human–computer interaction.
+        </p>
+      </section>
+
+      <section>
+        <h2>Certifications</h2>
+        <ul style="margin-top: 0;">
+          <li>AWS Certified Solutions Architect – Associate (2021)</li>
+        </ul>
+      </section>
+    </div>
+  </body>
+</html>

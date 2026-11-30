@@ -1,0 +1,80 @@
+{
+  "summary": "Senior engineer with nine years building fast, accessible React and TypeScript interfaces and the reusable component libraries that keep them consistent. I led the front end of a customer-facing analytics product used by 40,000+ users, care about performance and accessibility, and enjoy mentoring. Brightwave's front-end-first Senior Frontend Engineer role is squarely where I do my strongest work.",
+  "headline": "Senior Frontend Engineer — React · TypeScript · Component Libraries",
+  "experiences": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Meridian Software",
+      "location": "Austin, TX",
+      "startDate": "Mar 2021",
+      "endDate": "Present",
+      "current": true,
+      "bullets": [
+        "Lead engineer on the customer-facing analytics dashboard, a React and TypeScript app used by 40,000+ monthly active users.",
+        "Tuned front-end performance and a typed tRPC/Zod API layer so the dashboard renders large datasets quickly and reliably.",
+        "Mentored four engineers and ran the team's code-review practice, shaping how the team builds UI.",
+        "Partnered closely with product and design to turn requirements into polished, responsive interfaces."
+      ]
+    },
+    {
+      "title": "Full-Stack Engineer",
+      "company": "Loop & Ladder",
+      "location": "Remote",
+      "startDate": "Jun 2018",
+      "endDate": "Feb 2021",
+      "current": false,
+      "bullets": [
+        "Built the React front end for a scheduling and billing product, growing it from prototype to 3,000 paying teams.",
+        "Shipped a self-serve onboarding flow that lifted trial-to-paid conversion by 18%.",
+        "Set up the automated front-end test suite (Jest, Playwright), taking releases from weekly to daily."
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "company": "Brightwork Digital Agency",
+      "location": "Austin, TX",
+      "startDate": "Aug 2015",
+      "endDate": "May 2018",
+      "current": false,
+      "bullets": [
+        "Delivered 20+ responsive client web applications in React, JavaScript, HTML, and CSS.",
+        "Built reusable component libraries and project scaffolding that cut new-project setup from days to hours.",
+        "Introduced automated accessibility and performance checks into the agency's build process."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS",
+      "field": "Computer Science",
+      "institution": "The University of Texas at Austin",
+      "startYear": "2011",
+      "endYear": "2015",
+      "details": "Graduated with honors. Coursework in distributed systems, databases, and human-computer interaction."
+    }
+  ],
+  "orderedSkills": [
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Tailwind CSS",
+    "Next.js",
+    "Playwright",
+    "Jest",
+    "Node.js",
+    "REST APIs",
+    "GraphQL",
+    "CI/CD",
+    "System design"
+  ],
+  "certifications": [
+    { "name": "AWS Certified Solutions Architect – Associate", "completed": "2022" },
+    { "name": "MongoDB Certified Developer Associate", "completed": "2020" }
+  ],
+  "tailoringNotes": [
+    "Reordered skills and bullets to put React, TypeScript, and front-end work first, matching Brightwave's front-end-focused posting.",
+    "Foregrounded the reusable component-library work and automated accessibility checks, since the role values design-system thinking, performance, and accessibility.",
+    "Kept the Node.js and API background present but understated — this is a front-end role, so backend depth is context rather than the headline.",
+    "Left data-visualization (D3/Recharts) and building a design system from scratch out rather than overstating them: they're lighter areas in this profile and worth addressing honestly with the closest real examples in an interview."
+  ]
+}
